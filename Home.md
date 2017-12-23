@@ -1,1 +1,6 @@
-Welcome to the lua-nginx-redis wiki!
+# 关于我
+* Ubuntu
+* MySQL
+* Nginx
+* PHP
+* PHP框架/库：Zend Framework、Yii
