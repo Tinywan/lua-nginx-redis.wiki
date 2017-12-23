@@ -1,11 +1,8 @@
-[[我|关于我]]
-
-== IT ==
-*[[Ubuntu]]
-*[[MySQL]] - [[SQL]]
-*[[Apache]] - [[Nginx]] - [[Tomcat]]
-*[[PHP]] - [[Common Lisp]] - [[JavaScript]]
-*PHP工具链：[[Xdebug]] - [[Phpmyadmin]] - [[PHPUnit]] - [[PEAR]] - [[Composer]] - [[Phpstorm]] - [[Vagrant]] - [[homeStead]]
+# 关于我
+* Ubuntu
+* MySQL
+* Nginx
+* PHP
 *PHP框架/库：[[Zend Framework]] - [[Laravel]] - [[Yii]] - [[MediaWiki]]
 *常用工具：[[Visual Studio Code|VSCode]] - [[Git]] - [[Postman]]
 *[[RabbitMQ]] - [[PRC]]
