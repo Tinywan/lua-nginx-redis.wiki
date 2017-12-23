@@ -1,6 +1,6 @@
 ## IT
 
-* [Ubuntu](https://feiffy.cc/Ubuntu)
+* [Ubuntu](https://github.com/Tinywan/lua-nginx-redis/wiki/Ubuntu)
 
 * MySQL
 
